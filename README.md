@@ -40,36 +40,6 @@ This project is ideal for those interested in **computer vision**, **ML integrat
    * Recommend products based on historical patterns and similarity
 4. The system displays personalized cosmetic suggestions.
 
----
-
-## 🤝 How to Contribute
-
-We’re actively looking for contributors who can help with:
-
-* 🖼️ Frontend UI (HTML/CSS/JS or Streamlit)
-* 🧠 ML model development (e.g., product clustering, user profiling)
-* 📦 Expanding the dataset with real cosmetic products
-* 📘 Writing documentation, improving UX, or testing
-
-### Contribution Steps
-
-1. Fork this repo
-2. Create a new branch
-
-   ```bash
-   git checkout -b feature-branch
-   ```
-3. Make your changes and commit
-
-   ```bash
-   git commit -m "Add your feature"
-   ```
-4. Push to your branch
-
-   ```bash
-   git push origin feature-branch
-   ```
-5. Open a Pull Request 🎉
 
 ---
 
@@ -98,10 +68,7 @@ We’re actively looking for contributors who can help with:
 
 ## 👩‍💻 Author
 
-Made with ❤️ by [Kasmya Bhatia](https://www.linkedin.com/in/kasmya-bhatia-8b472a276?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app)
-
-Feel free to connect for feedback, contributions, or collaboration.
-
+Made By Aditya Gupta under the guidance of Dr sandeep kaur (tiet)
 ---
 
 ## 📄 License
